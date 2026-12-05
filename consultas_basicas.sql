@@ -33,12 +33,12 @@ INSERT INTO sales VALUES (1010, '2024-03-20', 205, 304, 'Teclado Mecánico',   '
 
 
 -- Consulta 1: Exploración general de la tabla sales
-SELECT * FROM sales
+SELECT * FROM sales;
 -- Esta consulta se utiliza para casos donde es necesario ver la totalidad de los campos de la tabla.
 -- Debido a que presenta toda la información, en término de rendimiento: demanda un mayor uso de recursos, por lo que se recomienda solo cuando es indispensable ver todo el contenido de la tabla.
 
 -- Consulta 2: Selección de columnas específicas para finanzas
-SELECT customer_id, product_id, total_amount FROM sales
+SELECT customer_id, product_id, total_amount FROM sales;
 -- Utilizando esta consulta se puede ser más eficiente con la cantidad de información que se solicita.
 -- Puede hacer más eficiente el análisis porque proyecta los datos relacionados a la pregunta a resolver.
 
@@ -47,7 +47,7 @@ SELECT
 order_date AS fecha_pedido,
 product_name AS nombre_producto,
 quantity AS cantidad_unidades
-FROM sales
+FROM sales;
 -- Esta consulta facilita el entendimiento de variables técnicas para stakeholders que no se encuentran relacionados al contexto de la base de datos.
 -- Si el campo es muy ambiguo, ayuda a esclarecer su contenido, evitando así operaciones erróneas con otra información. 
 -- Ej: adicionar impuestos a un campo que ya incluía impuestos porque no se entendía si el monto total los consideraba.
